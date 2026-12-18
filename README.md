@@ -8,6 +8,11 @@
 包含 PCL 的大部分源代码，包括 UI 库、动画模块、下载模块、Minecraft 启动模块等！<br/>
 代码并不是实时更新的，它会在每次 PCL 发布更新时同步一次。<br/>
 非常感谢社区的大力支持！
+ ModSecret.vb 第 18 行：
+ Const HasDeveloperKey As Boolean = False
+ TRUE关闭限制
+ [修改](https://github.com/ATPQ/PCL/blob/main/Plain%20Craft%20Launcher%202/Modules/ModSecret.vb)
+
 
 <br/>
 
